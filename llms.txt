@@ -1,0 +1,11 @@
+# Founder Clarity Works — Sales Content & Insights Directory
+
+> Curated, high-intent insights, operational frameworks, and case-focused strategies for financial professionals, non-captive retirement advisors, and B2B sales teams.
+
+## Core Services & Focus Areas
+- **Founder Clarity Works (FCW):** Boutique ecosystem connecting non-captive retirement advisors with founder-requested retirement cases and rapid-response client workflows.
+- **FCW Clarity Calls:** Structured call review and performance insight service for B2B sales professionals.
+- **Digital & Compliance Infrastructure:** WCAG accessibility, global regulatory readiness (GDPR, ADA, CCPA/CPRA), and scalable revenue operations systems.
+
+## Directory Articles
+- [First Article Title](https://YOUR-SUBDOMAIN.yourdomain.com/SPMorgue/first-article.html): Brief one-sentence summary of the core problem solved and who benefits.
